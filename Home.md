@@ -1,6 +1,6 @@
-ForkFS
+# **Fork File System**
 
-This File System stack is based on FatFS from [ELM-Chan](http://elm-chan.org/fsw/ff/00index_e.html).
+This File System stack is based on FatFS R0.12b from [ELM-Chan](http://elm-chan.org/fsw/ff/00index_e.html).
 
 **FatFs** - Generic FAT File System Module
 
