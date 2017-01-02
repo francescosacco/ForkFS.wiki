@@ -6,7 +6,7 @@ This File System stack is based on FatFS R0.12b from [ELM-Chan](http://elm-chan.
 
 FatFs is a generic FAT/exFAT file system module for small embedded systems. The FatFs module is written in compliance with ANSI C (C89) and completely separated from the disk I/O layer. Therefore it is independent of the platform. It can be incorporated into small microcontrollers with limited resource, such as 8051, PIC, AVR, ARM, Z80, 78K and etc. Also Petit FatFs module for tiny microcontrollers is available here.
 
-Features
+* Features
 
 Windows compatible FAT/exFAT file system.
 Platform independent. Easy to port.
@@ -20,7 +20,7 @@ RTOS envilonment.
 Fixed or variable sector size.
 Read-only, optional API, I/O buffer and etc...
 
-Application Interface
+* Application Interface
 
 File Access
 
@@ -82,6 +82,6 @@ disk_write - Write sector(s)
 disk_ioctl - Control device dependent functions
 get_fattime - Get current time
 
-Resources
+* Resources
 
 The FatFs module is a free software opened for education, research and development. You can use, modify and/or redistribute it for personal projects or commercial products without any restriction under your responsibility. For further information, refer to the application note.
